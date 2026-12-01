@@ -1,0 +1,19 @@
+{
+  "name": "每日跃升 · Daily Rise",
+  "short_name": "每日跃升",
+  "description": "每天读新闻、读文学、练习英语演讲。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f7f3",
+  "theme_color": "#18353b",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
